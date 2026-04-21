@@ -77,7 +77,7 @@ app.post('/login', (req, res) => {
 app.get('/info', (req, res) => {
   res.json({
     protocolo : 'HTTPS',
-    puerto    : 443,
+    puerto    : process.env.PORT || 8080;
     cifrado   : 'TLS 1.2 / 1.3',
     certificado: 'Auto-firmado con OpenSSL (solo desarrollo)'
   });
