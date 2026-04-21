@@ -1,0 +1,2 @@
+# Configuraci-n-de-Servidor-HTTPS-con-Node.js-Express-y-Certificado-SSL-Auto-Firmado
+Este informe documenta el proceso de implementación de un servidor web seguro utilizando HTTPS en un entorno de desarrollo local con Node.js y Express. El objetivo principal es comprender cómo funcionan los certificados SSL/TLS, cómo se generan con la herramienta OpenSSL y cómo se integran en un servidor backend real.
