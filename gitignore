@@ -1,0 +1,11 @@
+node_modules/
+
+# Certificados SSL — NO subir al repositorio (buena práctica de seguridad)
+# Aunque sean auto-firmados, los certificados y claves privadas
+# no deben estar en control de versiones.
+ssl/*.key
+ssl/*.crt
+ssl/*.pem
+
+# Variables de entorno
+.env
